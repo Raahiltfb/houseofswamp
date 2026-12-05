@@ -1,0 +1,135 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-petrol);
+  color: var(--ink-cream);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-petrol);
+  color: var(--ink-cream);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Acid-Wash Petrol-Blue Canvas & Vintage Poster Distress */
+.hos-canvas {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+  background-color: var(--bg-petrol);
+  background-image:
+    /* Irregular washed-out cloudy patches */
+    radial-gradient(ellipse 68% 42% at 14% 12%, rgba(17, 83, 109, 0.42) 0%, transparent 72%),
+    radial-gradient(ellipse 52% 48% at 86% 24%, rgba(2, 24, 34, 0.72) 0%, transparent 70%),
+    radial-gradient(ellipse 62% 38% at 24% 48%, rgba(10, 70, 94, 0.35) 0%, transparent 74%),
+    radial-gradient(ellipse 56% 44% at 78% 62%, rgba(2, 29, 41, 0.65) 0%, transparent 68%),
+    radial-gradient(ellipse 70% 45% at 48% 86%, rgba(15, 76, 100, 0.32) 0%, transparent 72%),
+    /* Subtle warm vintage ink bleed in deep background */
+    radial-gradient(circle 420px at 88% 8%, rgba(212, 106, 56, 0.05) 0%, transparent 70%),
+    radial-gradient(circle 460px at 8% 72%, rgba(212, 161, 56, 0.04) 0%, transparent 70%),
+    /* Base directional tonal wash */
+    linear-gradient(168deg, #043347 0%, #032a3b 36%, #02202d 68%, #032a3b 100%);
+}
+
+/* Fine paper grain + distressed poster texture overlay */
+.hos-canvas::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.14;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.95'/%3E%3C/svg%3E");
+}
+
+/* Subtle vignette & worn poster edge wear */
+.hos-canvas::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 49;
+  background: radial-gradient(
+    ellipse 95% 90% at 50% 45%,
+    transparent 55%,
+    rgba(1, 14, 21, 0.58) 100%
+  );
+}
+
+.hos-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Typography Helpers */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* Accessible focus ring in burnt yellow */
+:focus-visible {
+  outline: 2px solid var(--accent-yellow);
+  outline-offset: 3px;
+}
+
+/* Section structural divider — editorial hairline, not a card */
+.hos-rule {
+  border: 0;
+  height: 1px;
+  width: 100%;
+  margin: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--rule-strong) 18%,
+    var(--rule-strong) 82%,
+    transparent 100%
+  );
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,72 @@
+.hos-footer {
+  border-top: 1px solid var(--rule-strong);
+  padding-block: clamp(2.5rem, 5vw, 3.75rem);
+  background: linear-gradient(180deg, transparent 0%, rgba(2, 22, 31, 0.7) 100%);
+}
+
+.hos-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+}
+
+.hos-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.25rem;
+}
+
+.hos-footer__link {
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-cream);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease;
+}
+
+.hos-footer__link:hover {
+  color: var(--accent-yellow);
+  border-bottom-color: var(--accent-yellow);
+}
+
+.hos-footer__copy {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-cream-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 640px) {
+  .hos-footer {
+    padding-block: 2.25rem;
+  }
+
+  .hos-footer__inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.35rem;
+  }
+
+  .hos-footer__brand .hos-logo--footer {
+    width: 96px;
+  }
+
+  .hos-footer__nav {
+    justify-content: center;
+    gap: 1rem 1.75rem;
+    padding-block: 0.25rem;
+  }
+
+  .hos-footer__copy {
+    font-size: 0.76rem;
+    line-height: 1.5;
+  }
+}

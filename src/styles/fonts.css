@@ -1,0 +1,29 @@
+/*
+ * Approved Typefaces Only:
+ * 1. Airone  — Heavy, bold, distinctive sans-serif
+ * 2. Kilmanjaro — Heavy, rounded, characterful display typeface
+ *
+ * Place the supplied font files in public/fonts/
+ * No substitute typefaces (Inter, Arial, Roboto, etc.) are permitted.
+ */
+
+@font-face {
+  font-family: 'Airone';
+  src:
+    url('/fonts/AironeFont-Demo.otf') format('opentype'),
+    url('/fonts/AironeFont-Demo.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kilmanjaro';
+  src:
+    url('/fonts/KilimanjaroSansRound2.woff2') format('woff2'),
+    url('/fonts/KilimanjaroSansRound2.woff') format('woff'),
+    url('/fonts/KilimanjaroSansRound2.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

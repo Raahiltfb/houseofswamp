@@ -1,0 +1,31 @@
+:root {
+  /* Core Petrol-Blue Acid-Wash Palette */
+  --bg-petrol: #032a3b;
+  --bg-petrol-deep: #021d29;
+  --bg-petrol-mid: #043347;
+  --bg-petrol-washed: #0a465e;
+  --bg-petrol-mist: #11536d;
+
+  /* Complementary Vintage Print Accents */
+  --ink-cream: #efe7d6;
+  --ink-cream-muted: #c2b8a3;
+  --ink-cream-faint: rgba(239, 231, 214, 0.56);
+  --accent-orange: #d46a38;
+  --accent-orange-hover: #e27b49;
+  --accent-yellow: #d4a138;
+  --accent-red: #b9443a;
+
+  /* Borders & Hairlines */
+  --rule-subtle: rgba(239, 231, 214, 0.16);
+  --rule-strong: rgba(239, 231, 214, 0.34);
+  --rule-orange: rgba(212, 106, 56, 0.55);
+
+  /* Approved Typefaces ONLY */
+  --font-display: 'Airone';
+  --font-body: 'Kilmanjaro';
+
+  /* Layout & Spacing */
+  --container-max: 1120px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+}
